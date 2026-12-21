@@ -1,6 +1,8 @@
 .landing-page {
     width: 100%;
-    aspect-ratio: 1440 / 1024;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flow-root;
     background-color: #141414;
 }
 
