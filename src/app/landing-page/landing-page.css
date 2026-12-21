@@ -1,3 +1,9 @@
+.landing-page {
+    width: 100%;
+    aspect-ratio: 1440 / 1024;
+    background-color: #141414;
+}
+
 .temp {
     margin: 24px;
     padding: 8px;
