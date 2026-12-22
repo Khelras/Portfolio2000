@@ -1,0 +1,15 @@
+.landing-page {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flow-root;
+    background-color: #141414;
+}
+
+.temp {
+    margin: 24px;
+    padding: 8px;
+    text-align: center;
+    font-size: 67px;
+    color: green;
+}

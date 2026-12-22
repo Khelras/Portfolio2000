@@ -1,12 +1,12 @@
 import { Component, signal } from '@angular/core';
+import { LandingPage } from './landing-page/landing-page';
 
 @Component({
     selector: 'app-root',
-    // template: `<p>Hello World!</p>`,
     standalone: true,
+    imports: [LandingPage],
     templateUrl: './app.html',
     styleUrls: ['./app.css'],
-    // styles: [''],
 })
 export class App {
     name = signal('Angelo');
