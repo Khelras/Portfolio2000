@@ -6,10 +6,16 @@
     background-color: #141414;
 }
 
+/* Styling for the Placeholder Text */
 .temp {
-    margin: 24px;
-    padding: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
+    height: 80vh;
+    height: 80svh;
+    width: 100%;
     font-size: 67px;
-    color: green;
+    font-weight: bold;
+    color: #9BC17A;
 }
