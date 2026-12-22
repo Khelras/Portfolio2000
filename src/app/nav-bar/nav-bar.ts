@@ -6,4 +6,6 @@ import { Component } from '@angular/core';
     templateUrl: './nav-bar.html',
     styleUrl: './nav-bar.css',
 })
-export class NavBar {}
+export class NavBar {
+    links = ['Home', 'Projects', 'About', 'Contact'];
+}

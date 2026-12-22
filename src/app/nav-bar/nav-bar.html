@@ -1,1 +1,9 @@
-<p>nav-bar works!</p>
+<nav class="navbar">
+    <span class="logo">AB</span>
+    <ul>
+        @for (link of links; track link)
+        {
+            <li><button type="button">{{ link }}</button></li>
+        }
+    </ul>
+</nav>
